@@ -1,0 +1,151 @@
+<!-- trangchu.html -->
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <title>GIỎ HÀNG</title>
+
+    <!-- Google Font -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+
+    <!-- Font Awesome -->
+    <link rel="stylesheet"
+        href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+
+    <!-- CSS -->
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="gio_hang.css">
+
+    <!-- Boxicons (footer) -->
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <div id="header"></div>
+<!-- Giỏ hàng -->
+<main class="cart-page">
+
+
+
+
+    <h1 class="cart-title">
+        Giỏ hàng của bạn
+    </h1>
+
+
+
+
+    <table class="cart-table">
+
+
+
+
+    <thead>
+        <tr>
+            <th>Sản phẩm</th>
+            <th>Giá</th>
+            <th>Số lượng</th>
+            <th>Thành tiền</th>
+            <th>Xóa</th>
+        </tr>
+    </thead>
+
+
+
+
+    <tbody id="cart-body">
+
+
+
+
+    </tbody>
+
+
+
+
+</table>
+
+
+<div class="cart-actions">
+
+
+    <a href="danh_muc.html"
+       class="continue-btn">
+
+
+       ← Tiếp tục mua hàng
+    </a>
+
+
+    <div class="cart-total">
+
+
+        <div class="total-line">
+            <span>Tạm tính</span>
+            <span id="subtotal">0đ</span>
+        </div>
+
+
+        <div class="total-line">
+            <span>Phí vận chuyển</span>
+            <span id="shipping">0đ</span>
+        </div>
+
+
+        <div class="total-line total-price">
+            <span>Tổng cộng</span>
+            <span id="total">0đ</span>
+        </div>
+
+
+        <a href="thanh_toan.html"
+           class="checkout-btn">
+
+
+           Thanh toán
+        </a>
+
+
+    </div>
+
+
+</div>
+
+
+</main>
+
+<div id="footer"></div>
+
+<script src="style.js"></script>
+<script>
+document.addEventListener('DOMContentLoaded', () => loadLayout());
+</script>
+<script src="gio_hang.js"></script>
+
+
+
+
+</body>
+</html>
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+
+

@@ -1,0 +1,130 @@
+
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+   
+    <title>Trang chủ - Beauty Cosmetic Beauty</title>
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+    <link rel="stylesheet" href="trang_chu.css">
+
+    <link href="https://unpkg.com/boxicons@2.1.4/css/boxicons.min.css" rel="stylesheet">
+</head>
+<body>
+
+    <div id="header"></div>
+
+    <section class="banner">
+        <div class="container banner-content">
+            <div class="banner-text">
+                <h1>Nâng tầm vẻ đẹp <br>Lan tỏa tự tin</h1>
+                <p>
+                    Khám phá các sản phẩm làm đẹp chính hãng
+                    được chọn lọc dành riêng cho bạn.
+                </p>
+        </div>
+    </section>
+
+    <section class="category">
+        <div class="container category-grid">
+             <a href="danh_muc.html?category=chamsocda">
+            <div class="cate-item">
+                <i class="fa-solid fa-pump-soap"></i>
+                <p>CHĂM SÓC DA</p>
+            </div></a>
+              <a href="danh_muc.html?category=trangdiem">
+            <div class="cate-item">
+                <i class="fa-solid fa-wand-magic-sparkles"></i>
+                <p>TRANG ĐIỂM</p>
+            </div>
+            </a>
+  <a href="danh_muc.html?category=chongnang">
+            <div class="cate-item">
+                <i class="fa-solid fa-sun"></i>
+                <p>CHỐNG NẮNG</p>
+            </div></a>
+ 
+  <a href="danh_muc.html?category=chamsoctoc">
+            <div class="cate-item">
+                <i class="fa-solid fa-scissors"></i>
+                <p>CHĂM SÓC TÓC</p>
+            </div>
+</a>
+        </div>
+    </section>
+
+    <section class="products">
+        <div class="container">
+            <div class="section-title">
+                <h2>FLASH SALE</h2>
+                <a href="flash_sale.html">Xem tất cả</a>
+            </div>
+
+ <div class="product-grid" id="danh-sach-flash-sale">
+    </div>
+        </div>
+    </section>
+
+    <section class="sale-banner">
+        <div class="container sale-box">
+           <div>
+                <h2>KHUYẾN MÃI ĐẶC BIỆT</h2>
+                <h1>GIẢM ĐẾN 50%</h1>
+                <a href = "khuyen_mai.html"><button>MUA NGAY</button></a>
+            </div>
+        </div>
+    </section>
+
+    <section class="blog">
+        <div class="container">
+            <div class="section-title">
+                <h2>TIN TỨC LÀM ĐẸP</h2>
+                <a href="tin_tuc.html">Xem thêm</a>
+            </div>
+
+            <div class="blog-grid">
+              <div class="blog-card">
+                      <a href="chi_tiet_haircare.html"><img src="images/haircare_packaging.png" alt="Chăm sóc tóc">
+                    <div class="blog-content">
+                        <h3>Phục hồi tóc hư tổn tại nhà chuẩn Salon</h3>
+                        <p>Tóc khô xơ, chẻ ngọn do hóa chất và nhiệt độ có thể được cải thiện...</p>
+                    </div></a>
+                </div>
+
+                <div class="blog-card">
+                      <a href="chi_tiet_review.html"><img src="images/sunscreen_packaging.png" alt="Review kem chống nắng">
+                    <div class="blog-content">
+                        <h3>Top kem chống nắng chân ái </h3>
+                        <p>Không quá cầu kỳ, xu hướng Clean Girl Makeup ...</p>
+                    </div></a>
+                </div>
+
+                <div class="blog-card">
+                     <a href="chi_tiet_makeup.html"><img src="images/news_makeup.png" alt="">
+                    <div class="blog-content">
+                        <h3>Top 3 xu hướng trang điểm "Clean Girl" </h3>
+                        <p>Bảo vệ da khỏi nắng nóng và tia UV hiệu quả...</p>
+                    </div></a>
+                </div>
+            </div>
+        </div>
+    </section>
+
+<div id="footer"></div>
+<script src="style.js"></script>
+<script>
+document.addEventListener("DOMContentLoaded", () => {
+    loadLayout();
+});
+</script>
+
+<script src="flash_sale.js"></script>
+<script src="san_pham.js"></script>
+
+</body>
+</html>
